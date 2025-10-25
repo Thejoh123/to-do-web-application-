@@ -1,0 +1,70 @@
+.main {
+    display: block;
+    align-items: center;
+    width: fit-content;
+    min-height: 50vh;
+    padding: 0 50px 0 50px;
+    margin: auto;
+    box-shadow: black;
+    justify-content: space-evenly;
+    background-color: #f1caec;
+}
+
+input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: white;
+    padding: 10px;
+    font-weight: 14px;
+}
+
+button{
+    border: none;
+    outline: none;
+    padding: 10px 50px;
+    color: #f0f0f0;
+    background-color: rgb(187, 65, 65);
+    margin-left: 150px;
+    font-size: 16px;
+    cursor: pointer;
+    float: right;
+}
+
+button:hover{
+    background: #e95c5c;
+}
+
+ul li{
+    font-size: 20px;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+
+ul li span{
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: black;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+}
+
+ul li span:hover{
+    background: #edeef0;
+}
+
+.checked{
+    color: #555;
+    text-decoration: line-through;
+}
+
+.checked{
+    list-style-image: url(/images/check.png);
+}
